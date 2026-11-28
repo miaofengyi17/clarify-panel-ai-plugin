@@ -1,2 +1,0 @@
-# Development-only dependencies.
-pyinstaller>=6.10
